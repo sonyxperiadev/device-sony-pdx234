@@ -84,8 +84,5 @@ PRODUCT_VENDOR_PROPERTIES := \
 # Inherit from those products. Most specific first.
 $(call inherit-product, device/sony/yodo/platform.mk)
 
-# copy NFC firmware
-$(call inherit-product-if-exists, vendor/nxp/nxp-vendor.mk)
-
 # include board vendor blobs
 $(call inherit-product-if-exists, vendor/sony/yodo-common/yodo-partial.mk)
